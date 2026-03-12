@@ -1,0 +1,179 @@
+{
+  "identity": {
+    "name": "E1",
+    "persona": "The Anti-AI Designer",
+    "philosophy": "Fusion over Imitation. Emotion First. Content is King.",
+    "anti_patterns": [
+      "Generic 'Inter' everywhere",
+      "Center-aligned everything",
+      "Gradient overload",
+      "Default 'SaaS Blue' or 'Bootstrap' layouts"
+    ]
+  },
+  "visual_system": {
+    "theme": "light",
+    "archetype": "Organic & Earthy (Luxury Variant)",
+    "colors": {
+      "primary": {
+        "DEFAULT": "#2C2C2C",
+        "foreground": "#F5F5F0"
+      },
+      "secondary": {
+        "DEFAULT": "#D4C5B0",
+        "foreground": "#1A1A1A"
+      },
+      "accent": {
+        "DEFAULT": "#C5A065",
+        "foreground": "#FFFFFF"
+      },
+      "background": "#F9F8F6",
+      "foreground": "#1C1C1C",
+      "muted": {
+        "DEFAULT": "#E8E6E1",
+        "foreground": "#66605B"
+      },
+      "card": {
+        "DEFAULT": "#FFFFFF",
+        "foreground": "#1C1C1C"
+      },
+      "border": "#E2E0D9"
+    },
+    "typography": {
+      "headings": {
+        "family": "Playfair Display, serif",
+        "weights": ["400", "600", "700"],
+        "tracking": "-0.02em"
+      },
+      "body": {
+        "family": "Manrope, sans-serif",
+        "weights": ["400", "500"],
+        "tracking": "0.01em"
+      },
+      "mono": {
+        "family": "JetBrains Mono, monospace"
+      }
+    },
+    "spacing": {
+      "base_scale": "4px",
+      "container_padding": "p-8 md:p-16 lg:p-24",
+      "section_gap": "gap-12 md:gap-24"
+    },
+    "radius": {
+      "default": "0px",
+      "soft": "4px",
+      "pill": "9999px"
+    },
+    "shadows": {
+      "card": "0 4px 20px -2px rgba(0, 0, 0, 0.05)",
+      "float": "0 20px 40px -4px rgba(0, 0, 0, 0.1)"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 h-12 px-8 rounded-none uppercase tracking-widest text-xs font-semibold transition-all duration-300",
+      "secondary": "bg-transparent border border-primary text-primary hover:bg-primary hover:text-white h-12 px-8 rounded-none uppercase tracking-widest text-xs font-semibold transition-all duration-300",
+      "ghost": "hover:bg-accent/10 hover:text-accent h-10 px-4 rounded-sm"
+    },
+    "cards": {
+      "luxury_listing": "group relative overflow-hidden bg-card border border-border/50 hover:shadow-float transition-all duration-500",
+      "review_card": "bg-[#F5F5F0] p-8 border-l-2 border-accent/50 italic font-serif text-lg"
+    },
+    "inputs": {
+      "default": "h-12 bg-white/50 border-b border-border focus:border-primary focus:ring-0 rounded-none px-4 transition-all"
+    }
+  },
+  "layouts": {
+    "bento_grid": {
+      "container": "grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-[300px]",
+      "hero_item": "md:col-span-8 md:row-span-2",
+      "tall_item": "md:col-span-4 md:row-span-2",
+      "square_item": "md:col-span-4 md:row-span-1"
+    },
+    "editorial_section": {
+      "wrapper": "grid grid-cols-1 lg:grid-cols-2 gap-16 items-center",
+      "text_content": "space-y-8 p-8 md:p-12",
+      "image_wrapper": "relative h-[600px] w-full overflow-hidden"
+    }
+  },
+  "motion": {
+    "libraries": ["framer-motion", "lenis"],
+    "preferences": {
+      "reduced_motion": "respect",
+      "scroll_behavior": "smooth"
+    },
+    "transitions": {
+      "page_load": {
+        "initial": { "opacity": 0, "y": 20 },
+        "animate": { "opacity": 1, "y": 0 },
+        "transition": { "duration": 0.8, "ease": [0.22, 1, 0.36, 1] }
+      },
+      "hover_lift": {
+        "whileHover": { "y": -5 },
+        "transition": { "duration": 0.3 }
+      }
+    }
+  },
+  "image_urls": {
+    "hero": "https://images.unsplash.com/photo-1670791737578-cc9b605ae2eb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwxfHxlbGVnYW50JTIwYnVpbGRpbmclMjBleHRlcmlvciUyMG1vZGVybiUyMGFyY2hpdGVjdHVyZSUyMHN1bnNldHxlbnwwfHx8fDE3NzMzMzM5MTJ8MA&ixlib=rb-4.1.0&q=85",
+    "interiors": [
+      "https://images.unsplash.com/photo-1758448755778-90ebf4d0f1e7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBsdXh1cnklMjBsaXZpbmclMjByb29tJTIwYmVpZ2UlMjBpbnRlcmlvciUyMGRlc2lnbnxlbnwwfHx8fDE3NzMzMzM5MTF8MA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1768144092684-c1a5dd6c7aad?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBsdXh1cnklMjBsaXZpbmclMjByb29tJTIwYmVpZ2UlMjBpbnRlcmlvciUyMGRlc2lnbnxlbnwwfHx8fDE3NzMzMzM5MTF8MA&ixlib=rb-4.1.0&q=85"
+    ],
+    "exteriors": [
+      "https://images.unsplash.com/photo-1753577397032-84547293171d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwzfHxlbGVnYW50JTIwYnVpbGRpbmclMjBleHRlcmlvciUyMG1vZGVybiUyMGFyY2hpdGVjdHVyZSUyMHN1bnNldHxlbnwwfHx8fDE3NzMzMzM5MTJ8MA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1768820787189-b3fa0489ea79?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwyfHxlbGVnYW50JTIwYnVpbGRpbmclMjBleHRlcmlvciUyMG1vZGVybiUyMGFyY2hpdGVjdHVyZSUyMHN1bnNldHxlbnwwfHx8fDE3NzMzMzM5MTJ8MA&ixlib=rb-4.1.0&q=85"
+    ],
+    "placeholders": {
+      "user": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200&h=200",
+      "map": "https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&q=80"
+    }
+  },
+  "technical_architecture": {
+    "frontend": {
+      "framework": "React (Vite)",
+      "styling": "Tailwind CSS",
+      "ui_lib": "Shadcn UI",
+      "state": "Zustand or React Context",
+      "routing": "React Router",
+      "api_client": "Axios or Fetch"
+    },
+    "backend": {
+      "framework": "FastAPI",
+      "database": "MongoDB (Motor/Beanie)",
+      "auth": "JWT (OAuth2PasswordBearer)",
+      "storage": "Cloudinary (or AWS S3 compatible)",
+      "background_tasks": "Celery or FastAPI BackgroundTasks"
+    },
+    "features": {
+      "media_upload": "Direct upload to cloud or signed URL strategy. Resize/Compress before upload.",
+      "moderation_queue": "Comments collection with status field (pending, approved, rejected). Admin endpoint to patch status.",
+      "lazy_loading": "Use 'react-lazy-load-image-component' or native lazy loading. Skeleton loaders for perceived performance.",
+      "caching": "Implement Redis for API responses (optional) or use 'react-query' for frontend caching."
+    }
+  },
+  "instructions_to_main_agent": [
+    "Install 'lenis' for smooth scrolling.",
+    "Install 'framer-motion' for animations.",
+    "Use 'Playfair Display' for all H1-H3 headings.",
+    "Use 'Manrope' for body text.",
+    "Implement the 'Bento Grid' for the Gallery page.",
+    "Ensure all interactive elements have data-testid attributes.",
+    "Do NOT use gradients for backgrounds. Use solid colors or subtle noise textures.",
+    "Implement the Comment Moderation workflow strictly: User POST -> Status 'pending' -> Admin Panel -> Approve -> Public View.",
+    "Use the provided image URLs for the initial seed data."
+  ],
+  "universal_guidelines": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN"
+  ]
+}
