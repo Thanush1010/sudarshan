@@ -1,52 +1,73 @@
-import { useEffect } from "react";
-import "@/App.css";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import axios from "axios";
-
-const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
-const API = `${BACKEND_URL}/api`;
-
-const Home = () => {
-  const helloWorldApi = async () => {
-    try {
-      const response = await axios.get(`${API}/`);
-      console.log(response.data.message);
-    } catch (e) {
-      console.error(e, `errored out requesting / api`);
-    }
-  };
-
-  useEffect(() => {
-    helloWorldApi();
-  }, []);
-
-  return (
-    <div>
-      <header className="App-header">
-        <a
-          className="App-link"
-          href="https://emergent.sh"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img src="https://avatars.githubusercontent.com/in/1201222?s=120&u=2686cf91179bbafbc7a71bfbc43004cf9ae1acea&v=4" />
-        </a>
-        <p className="mt-5">Building something incredible ~!</p>
-      </header>
-    </div>
-  );
-};
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { Toaster } from '@/components/ui/sonner';
+import HomePage from '@/pages/HomePage';
+import GalleryPage from '@/pages/GalleryPage';
+import ReviewsPage from '@/pages/ReviewsPage';
+import NearbyPage from '@/pages/NearbyPage';
+import AboutPage from '@/pages/AboutPage';
+import AdminLogin from '@/pages/admin/AdminLogin';
+import AdminDashboard from '@/pages/admin/AdminDashboard';
+import MediaManager from '@/pages/admin/MediaManager';
+import CommentModeration from '@/pages/admin/CommentModeration';
+import LocationManager from '@/pages/admin/LocationManager';
+import ContentEditor from '@/pages/admin/ContentEditor';
+import PrivateRoute from '@/components/PrivateRoute';
+import '@/App.css';
 
 function App() {
   return (
     <div className="App">
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={<Home />}>
-            <Route index element={<Home />} />
-          </Route>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/gallery" element={<GalleryPage />} />
+          <Route path="/reviews" element={<ReviewsPage />} />
+          <Route path="/nearby" element={<NearbyPage />} />
+          <Route path="/about" element={<AboutPage />} />
+          <Route path="/admin/login" element={<AdminLogin />} />
+          <Route
+            path="/admin/dashboard"
+            element={
+              <PrivateRoute>
+                <AdminDashboard />
+              </PrivateRoute>
+            }
+          />
+          <Route
+            path="/admin/media"
+            element={
+              <PrivateRoute>
+                <MediaManager />
+              </PrivateRoute>
+            }
+          />
+          <Route
+            path="/admin/comments"
+            element={
+              <PrivateRoute>
+                <CommentModeration />
+              </PrivateRoute>
+            }
+          />
+          <Route
+            path="/admin/locations"
+            element={
+              <PrivateRoute>
+                <LocationManager />
+              </PrivateRoute>
+            }
+          />
+          <Route
+            path="/admin/content"
+            element={
+              <PrivateRoute>
+                <ContentEditor />
+              </PrivateRoute>
+            }
+          />
         </Routes>
       </BrowserRouter>
+      <Toaster position="top-right" />
     </div>
   );
 }
